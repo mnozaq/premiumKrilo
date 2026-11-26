@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>premium.Krilo</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+.lab-page { width:min(96vw,1440px); min-height:650px; margin:7vh auto 0; background:#fff; border:1px solid #555; padding:24px; }
+.lab-nav { display:flex; gap:20px; flex-wrap:wrap; margin-bottom:22px; border-bottom:1px solid #222; padding-bottom:14px; }
+.lab-nav a { color:#111; text-decoration:none; font-weight:bold; }
+.lab-title { text-align:center; margin:15px 0 25px; }
+.lab-card { border:1.5px solid #222; border-radius:24px; padding:18px; height:100%; text-align:center; }
+.lab-card img { max-width:100%; max-height:190px; object-fit:contain; margin-bottom:12px; }
+.lab-footer { margin-top:30px; border-top:1px solid #222; padding-top:15px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+@media(max-width:760px){ .lab-page{width:100%;margin:0;padding:14px;} }
+</style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+<div class="lab-page">
+<header class="d-flex justify-content-between align-items-center flex-wrap">
+<h2><span>premium.</span><b style="color:#b99c5a">Krilo</b></h2>
+<div class="text-right">Apple техника</div>
+</header>
+<nav class="lab-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="cart.html">Корзина</a>
+<a href="contacts.html">Контакты</a>
+<a href="delivery.html">Доставка и гарантии</a>
+</nav>
+
+<h1 class="lab-title">Каталог товаров</h1>
+<div class="catalog-search-wrap">
+  <input id="siteSearch" type="search" class="form-control" aria-label="Поиск товаров" placeholder="Поиск товаров..." autocomplete="off">
+  <p id="searchMessage" class="search-message" aria-live="polite"></p>
+</div>
+<div class="container-fluid"><div class="row">
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone16pro.jpg" alt="iPhone 16 Pro"><h4>iPhone 16 Pro</h4><p>Смартфон Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone17pro.jpg" alt="iPhone 17 Pro"><h4>iPhone 17 Pro</h4><p>Новинка Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone12.jpg" alt="iPhone 12"><h4>iPhone 12</h4><p>Смартфон Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone16duo.jpg" alt="iPhone 16 Duo"><h4>iPhone 16 Duo</h4><p>Смартфон Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/airpods.jpg" alt="AirPods"><h4>AirPods</h4><p>Наушники Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/rayban.jpg" alt="Ray Ban"><h4>Ray Ban</h4><p>Аксессуар</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+</div></div>
+<div class="alert alert-light border mt-3"><strong>Помощь с выбором:</strong> если вы не нашли нужную модель, свяжитесь с нами через страницу <a href="contacts.html">Контакты</a>. Информация о доставке, оплате и гарантиях размещена <a href="delivery.html">здесь</a>.</div>
+<footer class="lab-footer"><span>premium.Krilo</span><span>☎ +79247364813</span></footer>
+</div><script src="search.js"></script>
+</body></html>

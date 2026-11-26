@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>premium.Krilo</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <div class="site-frame">
+    <aside class="left-rail">
+      <button class="menu-btn" aria-label="Меню">☰</button>
+      <button class="chat-btn" aria-label="Чат">◯</button>
+    </aside>
+    <header class="topbar">
+      <div class="logo"><span>premium.</span><b>Krilo</b></div>
+      <div class="search">
+  <span class="magnifier" aria-hidden="true"></span>
+  <input id="siteSearch" type="search" aria-label="Поиск товаров" placeholder="Поиск товаров..." autocomplete="off">
+</div>
+<div id="searchMessage" class="search-message" aria-live="polite"></div>
+      <div class="top-icons">
+        <span class="map-icon">◫</span>
+        <span class="pin-icon">◎</span>
+        <div class="address">г. Барнаул<br>ТЦ Арена 2 этаж</div>
+        <span class="bag">▢</span>
+        <span class="login">↪</span>
+      </div>
+    </header>
+<nav class="main-nav" aria-label="Навигация по сайту">
+  <a href="index.html">Главная</a>
+  <a href="catalog.html">Каталог</a>
+  <a href="cart.html">Корзина</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="delivery.html">Доставка и гарантии</a>
+</nav>
+
+    <main class="main-area">
+      <section class="catalog">
+        <div class="product-grid">
+          <article class="product">
+            <div class="product-image"><img src="images/iphone16pro.jpg" alt="iPhone 16 Pro"></div>
+            <h3>iPhone 16 Pro</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/iphone17pro.jpg" alt="iPhone 17 Pro"></div>
+            <h3>iPhone 17 Pro</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/iphone12.jpg" alt="iPhone 12"></div>
+            <h3>iPhone 12</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/iphone16duo.jpg" alt="iPhone 16 Duo"></div>
+            <h3>iPhone 16 Duo</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/airpods.jpg" alt="AirPods"></div>
+            <h3>AirPods</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/rayban.jpg" alt="Ray Ban"></div>
+            <h3>Ray Ban</h3><p>30 товаров</p>
+          </article>
+        </div>
+      </section>
+      <aside class="news">
+        <h2>Предзаказ новинок от<br>Apple последних годов</h2>
+        <img src="images/sidebar_laptop.jpg" alt="Новинка Apple">
+        <img src="images/sidebar_phone_fold.jpg" alt="Новинка Apple">
+        <img src="images/sidebar_iphone.jpg" alt="Новинка Apple">
+      </aside>
+    </main>
+    <footer class="footer">
+      <nav><a href="contacts.html">Контакты</a><a href="catalog.html">Каталог и доставка</a><a href="cart.html">Корзина</a><a href="delivery.html">Доставка и гарантии</a></nav>
+      <div class="phone">☎ &nbsp;+79247364813</div>
+    </footer>
+  </div>
+<script src="search.js"></script>
+</body>
+</html>

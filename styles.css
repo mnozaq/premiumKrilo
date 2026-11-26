@@ -1,0 +1,140 @@
+/* ЛАБОРАТОРНАЯ РАБОТА №3 — CSS
+   Этот файл управляет внешним видом сайта premium.Krilo.
+   Селекторы выбирают элементы HTML, а свойства задают их оформление.
+*/
+
+/* 1. Общие настройки страницы */
+* { box-sizing: border-box; }
+/* Фон, цвет текста и шрифт всей страницы */
+body { margin: 0; background: #E6E9ED; color: #2B3036; font-family: Georgia, "Times New Roman", serif; }
+/* 2. Основная рамка сайта */
+.site-frame {
+  width: min(96vw, 1440px);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: 650px;
+  margin: 7vh auto 0;
+  background: #F7F8FA;
+  border: 1px solid #8B929B;
+  box-shadow: 0 12px 34px rgba(35, 10, 18, .18);
+  position: relative;
+  overflow: hidden;
+}
+/* 3. Левая панель */
+.left-rail {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 6.8%;
+  border-right: 2px solid #B7BEC6; background: #EEF1F4; display: flex; flex-direction: column;
+  justify-content: space-between; align-items: center; padding: 16px 0;
+}
+/* Кнопки меню и чата */
+.menu-btn, .chat-btn { background: #EEF1F4; border: 0; color: #414852; font-size: 30px; cursor: pointer; }
+.chat-btn { font-size: 25px; margin-bottom: 8px; }
+/* 4. Верхняя панель и логотип */
+.topbar {
+  height: 13%; margin-left: 6.8%; display: flex; align-items: center;
+  gap: 2.4%; padding: 0 1.2%;
+}
+/* Логотип */
+.logo { font-size: clamp(22px, 2.4vw, 36px); font-weight: bold; white-space: nowrap; }
+.logo b { color: #C9CED4; }
+/* Поисковая строка */
+.search { height: 48px; width: 38%; border: 1.5px solid #C9CED4; border-radius: 30px; position: relative; margin-left: 6%; flex-shrink: 0; }
+.magnifier { position: absolute; width: 18px; height: 18px; border: 2.5px solid #222; border-radius: 50%; left: 20px; top: 12px; }
+.magnifier:after { content: ""; width: 9px; height: 2px; background: #222; position: absolute; right: -7px; bottom: -4px; transform: rotate(45deg); }
+/* Значки и адрес */
+.top-icons { display: flex; align-items: center; gap: 15px; margin-left: auto; font-family: Arial, sans-serif; font-size: 27px; white-space: nowrap; }
+.address { font-family: Georgia, serif; font-size: clamp(12px, 1.2vw, 17px); line-height: 1.2; text-align: center; white-space: nowrap; }
+/* 5. Основная часть сайта */
+.main-area { margin-left: 6.8%; height: 77%; display: flex; padding: 1.4% 1%; gap: 1.5%; }
+.catalog { flex: 1; min-width: 0; }
+/* Сетка карточек товаров */
+.product-grid { height: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); column-gap: 3%; row-gap: 6%; }
+/* Карточка товара */
+.product { text-align: center; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+/* Область изображения товара */
+.product-image {
+  width: min(88%, 220px); height: 48%; min-height: 145px; max-height: 210px;
+  border: 1.5px solid #C9CED4; border-radius: 32px; background: #FFFCF9; display: flex;
+  justify-content: center; align-items: center; overflow: hidden;
+}
+.product-image img { max-width: 90%; max-height: 90%; object-fit: contain; }
+.product h3 { font-size: clamp(15px, 1.35vw, 20px); margin: 10px 0 2px; }
+.product p { color: #888; font-size: clamp(12px, 1.05vw, 16px); margin: 3px 0; }
+/* Блок новинок справа */
+.news {
+  width: 24%; min-width: 230px; border: 1.5px solid #C9CED4; padding: 8px; background: #EEF1F4;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.news h2 { font-family: Arial, sans-serif; font-size: clamp(14px, 1.25vw, 18px); text-align: center; margin: 0 0 2px; }
+.news img { width: 90%; height: 29%; object-fit: contain; }
+/* 6. Нижняя панель сайта */
+.footer {
+  position: absolute; bottom: 0; left: 6.8%; right: 0; height: 9%;
+  display: flex; align-items: center; justify-content: center;
+}
+.footer nav { display: flex; gap: clamp(18px, 2.5vw, 36px); font: clamp(11px, .9vw, 14px) Arial, sans-serif; }
+.footer a { color: #414852; text-decoration: none; }
+.phone { position: absolute; right: 7%; bottom: 2px; font-size: clamp(14px, 1.35vw, 19px); font-weight: bold; white-space: nowrap; }
+/* 7. Адаптация для экранов поменьше */
+@media (max-width: 1050px) {
+  .site-frame { width: 98vw; min-height: 600px; margin-top: 2vh; }
+  .search { margin-left: 2%; width: 33%; }
+  .top-icons { gap: 9px; font-size: 21px; }
+  .news { min-width: 200px; width: 26%; }
+  .product-image { width: 90%; min-height: 120px; }
+}
+/* Адаптация для телефонов */
+@media (max-width: 760px) {
+  .site-frame { width: 100%; aspect-ratio: auto; min-height: 100vh; margin: 0; overflow: visible; }
+  .topbar { flex-wrap: wrap; height: auto; padding: 14px 8px; gap: 10px; }
+  .search { margin-left: 0; width: 45%; }
+  .top-icons { gap: 8px; font-size: 18px; }
+  .address { font-size: 12px; }
+  .main-area { height: auto; flex-direction: column; padding: 12px; }
+  .product-grid { min-height: 720px; grid-template-rows: repeat(2, 330px); }
+  .product-image { min-height: 140px; height: 170px; }
+  .news { width: 100%; min-width: 0; height: 480px; }
+  .news img { height: 28%; }
+  .footer { position: relative; left: 6.8%; right: auto; width: 93.2%; min-height: 80px; flex-wrap: wrap; padding: 12px; }
+  .phone { position: static; margin-top: 10px; }
+}
+
+/* Search input: fits into the original rounded search area */
+.search input {
+  position:absolute; inset:0; width:100%; height:100%;
+  border:0; outline:0; background:transparent; border-radius:inherit;
+  padding:0 18px 0 52px; font:16px Arial,sans-serif; color:#111;
+}
+.search input::placeholder { color:#777; opacity:1; }
+.search:focus-within { box-shadow:0 0 0 2px rgba(0,0,0,.08); }
+.search-message { font:14px Arial,sans-serif; color:#555; margin:6px 0 0; }
+.catalog-search-wrap { max-width:500px; margin:0 auto 20px; }
+.catalog-search-wrap .search-message { text-align:center; min-height:20px; }
+.product[hidden], .lab-card[hidden] { display:none !important; }
+
+/* 8. Стили поисковой строки, добавленные к основному дизайну */
+
+/* Лабораторная работа 4: меню переходов на главной странице */
+.main-nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px 12px;
+  margin: 0 auto 16px;
+}
+.main-nav a {
+  color: #111;
+  text-decoration: none;
+  border: 1px solid #C9CED4;
+  border-radius: 12px;
+  padding: 6px 12px;
+}
+.main-nav a:hover {
+  background: #E5CDD1;
+}
+
+/* Мягкая матовая бургунди-палитра для лабораторной №4 */
+a { color: #414852; }
+button, .btn { border-color: #C9CED4; }
+button:hover, .btn:hover { background-color: #E5CDD1; }
