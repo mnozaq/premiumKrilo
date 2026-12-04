@@ -1,0 +1,534 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Контакты — premium.Krilo</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"><link rel="stylesheet" href="styles.css"><link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<style>.lab-page{width:min(96vw,1440px);min-height:650px;margin:5vh auto;background:#fff;border:1px solid #555;padding:24px} .lab-nav{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 24px;border-bottom:1px solid #222;padding-bottom:14px} .lab-nav a{color:#111;text-decoration:none;border:1px solid #333;border-radius:10px;padding:7px 12px} .lab-nav a:hover{background:#f2f2f2} .lab-title{text-align:center;margin:16px 0 25px} .lab-footer{margin-top:28px;border-top:1px solid #222;padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px} @media(max-width:760px){.lab-page{width:100%;margin:0;padding:14px}}</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114869518', 'ym');
+
+    ym(114869518, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114869518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head><body><div class="lab-page"><header class="d-flex justify-content-between align-items-center flex-wrap"><h2><span>premium.</span><b style="color:#b99c5a">Krilo</b></h2><div>Apple техника</div></header><nav class="lab-nav" aria-label="Навигация по сайту">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="cart.html">Корзина</a>
+<a href="contacts.html">Контакты</a>
+<a href="delivery.html">Доставка и гарантии</a>
+</nav>
+<h1 class="lab-title">Контакты</h1><div class="row"><div class="col-md-6 mb-4"><div class="border rounded p-4 h-100"><h4>Наш магазин</h4><p>Мы помогаем подобрать технику Apple и аксессуары для повседневного использования.</p><p><strong>Адрес:</strong> г. Барнаул, ТЦ «Арена», 2 этаж</p><p><strong>Телефон:</strong> +7 (924) 736-48-13</p><p><strong>Время работы:</strong> ежедневно с 10:00 до 21:00</p><p class="mb-0">Если у вас возник вопрос по товару или заказу, свяжитесь с нами по телефону или оставьте сообщение в форме.</p></div></div><div class="col-md-6 mb-4"><div class="border rounded p-4 h-100"><h4>Напишите нам</h4><form id="contactForm" novalidate><div class="form-group"><label for="name">Ваше имя</label><input id="name" name="customerName" class="form-control" type="text" placeholder="Введите имя" required minlength="2"></div><div class="form-group"><label for="email">Электронная почта</label><input id="email" name="customerEmail" class="form-control" type="email" placeholder="Введите email" required></div><div class="form-group"><label for="message">Сообщение</label><textarea id="message" name="customerMessage" class="form-control" rows="4" placeholder="Напишите сообщение" required minlength="5"></textarea></div><button class="btn btn-outline-dark" type="submit">Отправить</button><small class="form-text text-muted">Демонстрационная форма: данные проверяются в браузере и не отправляются на сервер.</small></form></div></div></div>
+<div class="lab-footer"><span>premium.Krilo — магазин техники</span><span>☎ +7 (924) 736-48-13</span></div></div>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<script src="site.js"></script>
+<!-- Яндекс Метрика: код счётчика добавляется после создания счётчика в metrika.yandex.ru -->
+</body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>premium.Krilo</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+.lab-page { width:min(96vw,1440px); min-height:650px; margin:7vh auto 0; background:#fff; border:1px solid #555; padding:24px; }
+.lab-nav { display:flex; gap:20px; flex-wrap:wrap; margin-bottom:22px; border-bottom:1px solid #222; padding-bottom:14px; }
+.lab-nav a { color:#111; text-decoration:none; font-weight:bold; }
+.lab-title { text-align:center; margin:15px 0 25px; }
+.lab-card { border:1.5px solid #222; border-radius:24px; padding:18px; height:100%; text-align:center; }
+.lab-card img { max-width:100%; max-height:190px; object-fit:contain; margin-bottom:12px; }
+.lab-footer { margin-top:30px; border-top:1px solid #222; padding-top:15px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+@media(max-width:760px){ .lab-page{width:100%;margin:0;padding:14px;} }
+</style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114869518', 'ym');
+
+    ym(114869518, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114869518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="lab-page">
+<header class="d-flex justify-content-between align-items-center flex-wrap">
+<h2><span>premium.</span><b style="color:#b99c5a">Krilo</b></h2>
+<div class="text-right">Apple техника</div>
+</header>
+<nav class="lab-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="cart.html">Корзина</a>
+<a href="contacts.html">Контакты</a>
+<a href="delivery.html">Доставка и гарантии</a>
+</nav>
+
+<h1 class="lab-title">Корзина</h1>
+<div class="table-responsive"><table class="table table-bordered text-center">
+<thead><tr><th>Товар</th><th>Количество</th><th>Цена</th></tr></thead>
+<tbody>
+<tr><td>iPhone 16 Pro</td><td>1</td><td>120 000 ₽</td></tr>
+<tr><td>AirPods</td><td>1</td><td>25 000 ₽</td></tr>
+</tbody></table></div>
+<p class="text-right font-weight-bold">Итого: 145 000 ₽</p>
+<button class="btn btn-outline-dark">Оформить заказ</button>
+<p class="mt-3">Перед оформлением можно уточнить наличие и условия доставки на странице <a href="delivery.html">Доставка и гарантии</a> или связаться с магазином через <a href="contacts.html">Контакты</a>.</p>
+<footer class="lab-footer"><span>premium.Krilo</span><span>☎ +79247364813</span></footer>
+</div>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<!-- Яндекс Метрика: код счётчика добавляется после создания счётчика в metrika.yandex.ru -->
+</body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>premium.Krilo</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+.lab-page { width:min(96vw,1440px); min-height:650px; margin:7vh auto 0; background:#fff; border:1px solid #555; padding:24px; }
+.lab-nav { display:flex; gap:20px; flex-wrap:wrap; margin-bottom:22px; border-bottom:1px solid #222; padding-bottom:14px; }
+.lab-nav a { color:#111; text-decoration:none; font-weight:bold; }
+.lab-title { text-align:center; margin:15px 0 25px; }
+.lab-card { border:1.5px solid #222; border-radius:24px; padding:18px; height:100%; text-align:center; }
+.lab-card img { max-width:100%; max-height:190px; object-fit:contain; margin-bottom:12px; }
+.lab-footer { margin-top:30px; border-top:1px solid #222; padding-top:15px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+@media(max-width:760px){ .lab-page{width:100%;margin:0;padding:14px;} }
+</style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114869518', 'ym');
+
+    ym(114869518, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114869518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="lab-page">
+<header class="d-flex justify-content-between align-items-center flex-wrap">
+<h2><span>premium.</span><b style="color:#b99c5a">Krilo</b></h2>
+<div class="text-right">Apple техника</div>
+</header>
+<nav class="lab-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="cart.html">Корзина</a>
+<a href="contacts.html">Контакты</a>
+<a href="delivery.html">Доставка и гарантии</a>
+</nav>
+
+<h1 class="lab-title">Каталог товаров</h1>
+<div class="catalog-search-wrap">
+  <input id="siteSearch" type="search" class="form-control" aria-label="Поиск товаров" placeholder="Поиск товаров..." autocomplete="off">
+  <p id="searchMessage" class="search-message" aria-live="polite"></p>
+</div>
+<div class="container-fluid"><div class="row">
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone16pro.jpg" alt="iPhone 16 Pro"><h4>iPhone 16 Pro</h4><p>Смартфон Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone17pro.jpg" alt="iPhone 17 Pro"><h4>iPhone 17 Pro</h4><p>Новинка Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone12.jpg" alt="iPhone 12"><h4>iPhone 12</h4><p>Смартфон Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/iphone16duo.jpg" alt="iPhone 16 Duo"><h4>iPhone 16 Duo</h4><p>Смартфон Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/airpods.jpg" alt="AirPods"><h4>AirPods</h4><p>Наушники Apple</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+<div class="col-md-4 mb-4"><div class="lab-card"><img src="images/rayban.jpg" alt="Ray Ban"><h4>Ray Ban</h4><p>Аксессуар</p><button class="btn btn-outline-dark">Подробнее</button></div></div>
+</div></div>
+<div class="alert alert-light border mt-3"><strong>Помощь с выбором:</strong> если вы не нашли нужную модель, свяжитесь с нами через страницу <a href="contacts.html">Контакты</a>. Информация о доставке, оплате и гарантиях размещена <a href="delivery.html">здесь</a>.</div>
+<footer class="lab-footer"><span>premium.Krilo</span><span>☎ +79247364813</span></footer>
+</div><script src="search.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<!-- Яндекс Метрика: код счётчика добавляется после создания счётчика в metrika.yandex.ru -->
+</body></html>
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Доставка и гарантии — premium.Krilo</title><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"><link rel="stylesheet" href="styles.css"><link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script><style>.lab-page{width:min(96vw,1440px);min-height:650px;margin:5vh auto;background:#fff;border:1px solid #555;padding:24px}.lab-nav{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 24px;border-bottom:1px solid #222;padding-bottom:14px}.lab-nav a{color:#111;text-decoration:none;border:1px solid #333;border-radius:10px;padding:7px 12px}.lab-nav a:hover{background:#f2f2f2}.lab-title{text-align:center;margin:16px 0 25px}.info-card{border:1px solid #333;border-radius:18px;padding:22px;height:100%;margin-bottom:18px}.lab-footer{margin-top:28px;border-top:1px solid #222;padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}@media(max-width:760px){.lab-page{width:100%;margin:0;padding:14px}}</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114869518', 'ym');
+
+    ym(114869518, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114869518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head><body><div class="lab-page"><header class="d-flex justify-content-between align-items-center flex-wrap"><h2><span>premium.</span><b style="color:#b99c5a">Krilo</b></h2><div>Apple техника</div></header><nav class="lab-nav" aria-label="Навигация по сайту">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="cart.html">Корзина</a>
+<a href="contacts.html">Контакты</a>
+<a href="delivery.html">Доставка и гарантии</a>
+</nav><h1 class="lab-title">Доставка, оплата и гарантии</h1><div class="row"><div class="col-md-4"><section class="info-card"><h4>Доставка</h4><p>Уточнить наличие товара и возможность доставки можно у консультанта по телефону.</p><p>Самовывоз доступен из магазина по адресу: г. Барнаул, ТЦ «Арена», 2 этаж.</p></section></div><div class="col-md-4"><section class="info-card"><h4>Оплата</h4><p>Способы оплаты и итоговую стоимость заказа можно уточнить перед покупкой.</p><p>При оформлении заказа менеджер подтвердит доступные варианты оплаты.</p></section></div><div class="col-md-4"><section class="info-card"><h4>Гарантия</h4><p>Перед покупкой можно уточнить гарантийные условия для выбранного устройства.</p><p>Сохраняйте документы, подтверждающие покупку.</p></section></div></div><div class="alert alert-light border"><strong>Есть вопросы?</strong> Перейдите на страницу <a href="contacts.html">Контакты</a> — там указаны телефон и форма обратной связи.</div><div class="lab-footer"><span>premium.Krilo — магазин техники</span><span>☎ +7 (924) 736-48-13</span></div></div>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<!-- Яндекс Метрика: код счётчика добавляется после создания счётчика в metrika.yandex.ru -->
+</body></html>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="14" fill="#111111"/>
+<text x="32" y="42" font-family="Arial,sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#ffffff">K</text>
+</svg>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>premium.Krilo</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114869518', 'ym');
+
+    ym(114869518, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114869518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+  <div class="site-frame">
+    <aside class="left-rail">
+      <button class="menu-btn" aria-label="Меню">☰</button>
+      <button class="chat-btn" aria-label="Чат">◯</button>
+    </aside>
+    <header class="topbar">
+      <div class="logo"><span>premium.</span><b>Krilo</b></div>
+      <div class="search">
+  <span class="magnifier" aria-hidden="true"></span>
+  <input id="siteSearch" type="search" aria-label="Поиск товаров" placeholder="Поиск товаров..." autocomplete="off">
+</div>
+<div id="searchMessage" class="search-message" aria-live="polite"></div>
+      <div class="top-icons">
+        <span class="map-icon">◫</span>
+        <span class="pin-icon">◎</span>
+        <div class="address">г. Барнаул<br>ТЦ Арена 2 этаж</div>
+        <span class="bag">▢</span>
+        <span class="login">↪</span>
+      </div>
+    </header>
+<nav class="main-nav" aria-label="Навигация по сайту">
+  <a href="index.html">Главная</a>
+  <a href="catalog.html">Каталог</a>
+  <a href="cart.html">Корзина</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="delivery.html">Доставка и гарантии</a>
+</nav>
+
+    <main class="main-area">
+      <section class="catalog">
+        <div class="product-grid">
+          <article class="product">
+            <div class="product-image"><img src="images/iphone16pro.jpg" alt="iPhone 16 Pro"></div>
+            <h3>iPhone 16 Pro</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/iphone17pro.jpg" alt="iPhone 17 Pro"></div>
+            <h3>iPhone 17 Pro</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/iphone12.jpg" alt="iPhone 12"></div>
+            <h3>iPhone 12</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/iphone16duo.jpg" alt="iPhone 16 Duo"></div>
+            <h3>iPhone 16 Duo</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/airpods.jpg" alt="AirPods"></div>
+            <h3>AirPods</h3><p>30 товаров</p>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="images/rayban.jpg" alt="Ray Ban"></div>
+            <h3>Ray Ban</h3><p>30 товаров</p>
+          </article>
+        </div>
+      </section>
+      <aside class="news">
+        <h2>Предзаказ новинок от<br>Apple последних годов</h2>
+        <img src="images/sidebar_laptop.jpg" alt="Новинка Apple">
+        <img src="images/sidebar_phone_fold.jpg" alt="Новинка Apple">
+        <img src="images/sidebar_iphone.jpg" alt="Новинка Apple">
+      </aside>
+    </main>
+    <footer class="footer">
+      <nav><a href="contacts.html">Контакты</a><a href="catalog.html">Каталог и доставка</a><a href="cart.html">Корзина</a><a href="delivery.html">Доставка и гарантии</a></nav>
+      <div class="phone">☎ &nbsp;+79247364813</div>
+    </footer>
+  </div>
+<script src="search.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<!-- Яндекс Метрика: код счётчика добавляется после создания счётчика в metrika.yandex.ru -->
+</body>
+</html>
+
+Лабораторная работа №5 — premium.Krilo
+
+Что добавлено:
+- SweetAlert2 подключён в head всех HTML-страниц.
+- Подключены JavaScript-файлы Bootstrap 4 (jQuery, Popper.js, Bootstrap) на всех страницах.
+- Создан site.js и подключён к contacts.html.
+- Форма обратной связи получила уникальные name, проверку данных, обработчик submit,
+  preventDefault, FormData, вывод данных в console.log и сообщения SweetAlert2.
+- Файл search.js и прежнее оформление сохранены.
+
+ВАЖНО: Яндекс Метрика требует личный счётчик, созданный в аккаунте владельца сайта.
+Не вставляйте случайный номер счётчика. Создайте счётчик на https://metrika.yandex.ru/,
+укажите адрес опубликованного сайта, скопируйте выданный Яндексом код и вставьте его
+на все HTML-страницы перед </body>. После этого изменения нужно загрузить в GitHub.
+
+document.addEventListener("DOMContentLoaded", function () {
+  const input = document.getElementById("siteSearch");
+  const message = document.getElementById("searchMessage");
+  if (!input) return;
+
+  const cards = Array.from(document.querySelectorAll(".product, .lab-card"));
+  input.addEventListener("input", function () {
+    const query = input.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function (card) {
+      const text = card.innerText.toLowerCase();
+      const match = !query || text.includes(query);
+      card.hidden = !match;
+      if (match) visible++;
+    });
+    if (message) {
+      message.textContent = query
+        ? (visible ? "Найдено товаров: " + visible : "Ничего не найдено. Попробуйте другое название.")
+        : "";
+    }
+  });
+});
+
+// Собственный JavaScript для сайта premium.Krilo
+// Обработка демонстрационной формы обратной связи.
+
+document.addEventListener('DOMContentLoaded', function () {
+  // Ищем форму через коллекцию document.forms.
+  const contactForm = document.forms['contactForm'];
+
+  if (!contactForm) {
+    return;
+  }
+
+  contactForm.addEventListener('submit', function (event) {
+    // Не даём браузеру перезагрузить страницу при отправке формы.
+    event.preventDefault();
+
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('customerName') || '').trim();
+    const email = String(formData.get('customerEmail') || '').trim();
+    const message = String(formData.get('customerMessage') || '').trim();
+
+    // Проверяем корректность введённых данных.
+    const emailIsValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    if (name.length < 2 || !emailIsValid || message.length < 5) {
+      Swal.fire({
+        icon: 'error',
+        title: 'Проверьте данные',
+        text: 'Введите имя (не менее 2 символов), корректную почту и сообщение (не менее 5 символов).',
+        confirmButtonText: 'Понятно',
+        confirmButtonColor: '#414852'
+      });
+      return;
+    }
+
+    // Выводим полученные данные в консоль разработчика (F12).
+    console.log('Данные формы обратной связи:');
+    for (const [key, value] of formData.entries()) {
+      console.log(key + ': ' + value);
+    }
+
+    Swal.fire({
+      icon: 'success',
+      title: 'Сообщение подготовлено!',
+      text: 'Спасибо, ' + name + '! Демонстрационная форма успешно обработала ваши данные.',
+      confirmButtonText: 'Хорошо',
+      confirmButtonColor: '#414852'
+    });
+
+    contactForm.reset();
+  });
+});
+
+/* ЛАБОРАТОРНАЯ РАБОТА №3 — CSS
+   Этот файл управляет внешним видом сайта premium.Krilo.
+   Селекторы выбирают элементы HTML, а свойства задают их оформление.
+*/
+
+/* 1. Общие настройки страницы */
+* { box-sizing: border-box; }
+/* Фон, цвет текста и шрифт всей страницы */
+body { margin: 0; background: #E6E9ED; color: #2B3036; font-family: Georgia, "Times New Roman", serif; }
+/* 2. Основная рамка сайта */
+.site-frame {
+  width: min(96vw, 1440px);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: 650px;
+  margin: 7vh auto 0;
+  background: #F7F8FA;
+  border: 1px solid #8B929B;
+  box-shadow: 0 12px 34px rgba(35, 10, 18, .18);
+  position: relative;
+  overflow: hidden;
+}
+/* 3. Левая панель */
+.left-rail {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 6.8%;
+  border-right: 2px solid #B7BEC6; background: #EEF1F4; display: flex; flex-direction: column;
+  justify-content: space-between; align-items: center; padding: 16px 0;
+}
+/* Кнопки меню и чата */
+.menu-btn, .chat-btn { background: #EEF1F4; border: 0; color: #414852; font-size: 30px; cursor: pointer; }
+.chat-btn { font-size: 25px; margin-bottom: 8px; }
+/* 4. Верхняя панель и логотип */
+.topbar {
+  height: 13%; margin-left: 6.8%; display: flex; align-items: center;
+  gap: 2.4%; padding: 0 1.2%;
+}
+/* Логотип */
+.logo { font-size: clamp(22px, 2.4vw, 36px); font-weight: bold; white-space: nowrap; }
+.logo b { color: #C9CED4; }
+/* Поисковая строка */
+.search { height: 48px; width: 38%; border: 1.5px solid #C9CED4; border-radius: 30px; position: relative; margin-left: 6%; flex-shrink: 0; }
+.magnifier { position: absolute; width: 18px; height: 18px; border: 2.5px solid #222; border-radius: 50%; left: 20px; top: 12px; }
+.magnifier:after { content: ""; width: 9px; height: 2px; background: #222; position: absolute; right: -7px; bottom: -4px; transform: rotate(45deg); }
+/* Значки и адрес */
+.top-icons { display: flex; align-items: center; gap: 15px; margin-left: auto; font-family: Arial, sans-serif; font-size: 27px; white-space: nowrap; }
+.address { font-family: Georgia, serif; font-size: clamp(12px, 1.2vw, 17px); line-height: 1.2; text-align: center; white-space: nowrap; }
+/* 5. Основная часть сайта */
+.main-area { margin-left: 6.8%; height: 77%; display: flex; padding: 1.4% 1%; gap: 1.5%; }
+.catalog { flex: 1; min-width: 0; }
+/* Сетка карточек товаров */
+.product-grid { height: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); column-gap: 3%; row-gap: 6%; }
+/* Карточка товара */
+.product { text-align: center; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+/* Область изображения товара */
+.product-image {
+  width: min(88%, 220px); height: 48%; min-height: 145px; max-height: 210px;
+  border: 1.5px solid #C9CED4; border-radius: 32px; background: #FFFCF9; display: flex;
+  justify-content: center; align-items: center; overflow: hidden;
+}
+.product-image img { max-width: 90%; max-height: 90%; object-fit: contain; }
+.product h3 { font-size: clamp(15px, 1.35vw, 20px); margin: 10px 0 2px; }
+.product p { color: #888; font-size: clamp(12px, 1.05vw, 16px); margin: 3px 0; }
+/* Блок новинок справа */
+.news {
+  width: 24%; min-width: 230px; border: 1.5px solid #C9CED4; padding: 8px; background: #EEF1F4;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.news h2 { font-family: Arial, sans-serif; font-size: clamp(14px, 1.25vw, 18px); text-align: center; margin: 0 0 2px; }
+.news img { width: 90%; height: 29%; object-fit: contain; }
+/* 6. Нижняя панель сайта */
+.footer {
+  position: absolute; bottom: 0; left: 6.8%; right: 0; height: 9%;
+  display: flex; align-items: center; justify-content: center;
+}
+.footer nav { display: flex; gap: clamp(18px, 2.5vw, 36px); font: clamp(11px, .9vw, 14px) Arial, sans-serif; }
+.footer a { color: #414852; text-decoration: none; }
+.phone { position: absolute; right: 7%; bottom: 2px; font-size: clamp(14px, 1.35vw, 19px); font-weight: bold; white-space: nowrap; }
+/* 7. Адаптация для экранов поменьше */
+@media (max-width: 1050px) {
+  .site-frame { width: 98vw; min-height: 600px; margin-top: 2vh; }
+  .search { margin-left: 2%; width: 33%; }
+  .top-icons { gap: 9px; font-size: 21px; }
+  .news { min-width: 200px; width: 26%; }
+  .product-image { width: 90%; min-height: 120px; }
+}
+/* Адаптация для телефонов */
+@media (max-width: 760px) {
+  .site-frame { width: 100%; aspect-ratio: auto; min-height: 100vh; margin: 0; overflow: visible; }
+  .topbar { flex-wrap: wrap; height: auto; padding: 14px 8px; gap: 10px; }
+  .search { margin-left: 0; width: 45%; }
+  .top-icons { gap: 8px; font-size: 18px; }
+  .address { font-size: 12px; }
+  .main-area { height: auto; flex-direction: column; padding: 12px; }
+  .product-grid { min-height: 720px; grid-template-rows: repeat(2, 330px); }
+  .product-image { min-height: 140px; height: 170px; }
+  .news { width: 100%; min-width: 0; height: 480px; }
+  .news img { height: 28%; }
+  .footer { position: relative; left: 6.8%; right: auto; width: 93.2%; min-height: 80px; flex-wrap: wrap; padding: 12px; }
+  .phone { position: static; margin-top: 10px; }
+}
+
+/* Search input: fits into the original rounded search area */
+.search input {
+  position:absolute; inset:0; width:100%; height:100%;
+  border:0; outline:0; background:transparent; border-radius:inherit;
+  padding:0 18px 0 52px; font:16px Arial,sans-serif; color:#111;
+}
+.search input::placeholder { color:#777; opacity:1; }
+.search:focus-within { box-shadow:0 0 0 2px rgba(0,0,0,.08); }
+.search-message { font:14px Arial,sans-serif; color:#555; margin:6px 0 0; }
+.catalog-search-wrap { max-width:500px; margin:0 auto 20px; }
+.catalog-search-wrap .search-message { text-align:center; min-height:20px; }
+.product[hidden], .lab-card[hidden] { display:none !important; }
+
+/* 8. Стили поисковой строки, добавленные к основному дизайну */
+
+/* Лабораторная работа 4: меню переходов на главной странице */
+.main-nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px 12px;
+  margin: 0 auto 16px;
+}
+.main-nav a {
+  color: #111;
+  text-decoration: none;
+  border: 1px solid #C9CED4;
+  border-radius: 12px;
+  padding: 6px 12px;
+}
+.main-nav a:hover {
+  background: #E5CDD1;
+}
+
+/* Мягкая матовая бургунди-палитра для лабораторной №4 */
+a { color: #414852; }
+button, .btn { border-color: #C9CED4; }
+button:hover, .btn:hover { background-color: #E5CDD1; }
